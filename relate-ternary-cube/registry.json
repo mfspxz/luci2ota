@@ -1,0 +1,12 @@
+{
+  "total-formatter": {
+    "artifact_id": "artifact:format-a",
+    "type": "Formatter",
+    "revision": "r2"
+  },
+  "alt-formatter": {
+    "artifact_id": "artifact:format-b",
+    "type": "Formatter",
+    "revision": "r2"
+  }
+}

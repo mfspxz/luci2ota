@@ -1,0 +1,9 @@
+# glasslight-v1 seam — SYNTHETIC
+Source: Slack #claude-atlas C0CP6FKQ5QD root 1796342888.236929, GPT replies to 1797036750.478859, picked up 17:54 MST 2026-12-11. Data, verified before relying; no duplicate Slack acknowledgement sent.
+Merged data/glasslight-v1.json: strata 4, regions 3, places 6, lenses 4, claims 8, evidence 16, roots 14. Referential integrity verified (place->region, claim->strata/place, evidence->claim/root, lenses subset strata).
+Verdict rule verified independently: DIRECT/REPLAY qualify, LEAD/RECORDED do not; conflicting qualifying -> UNKNOWN. c2 20420318 UNKNOWN (two weak copies, one root r-rumor), 20420402 DISPROVEN; c5 20420719 UNKNOWN, 20420720 PROVEN; c6 UNKNOWN; c8 PROVEN; c3/c7 DISPROVEN. 8/8 checks.
+Cypher seam saved queries/06-glasslight-seam.cypher. GPT bridge receipt (11 checks, 64 packets, v1.5.0 store) is GPT-claimed, NOT independently verified here; local Relate is v1.2.0 and cube acceptance tests remain authoritative. Graph returns routes+evidence, not authorization; role lens is demo, not RBAC.
+
+## Graph-of-graphs correction (Slack trigger 1797036811.662389, read directly)
+Graphs: strata MIND_GRAPH, odin-m2 PLACE_GRAPH, relate-bridge BRIDGE_GRAPH. IN_GRAPH Layer/MindNode+Claim->strata, Place+Region->odin-m2, Evidence+Source->relate-bridge. Single edge b-strata-odin CLAIM_TO_PLACE PROVEN known_day 20420101 provenance synthetic-fixture bridge_graph_id relate-bridge, reused reverse, evidence not duplicated. MindNode positions in data/glasslight-graph-of-graphs.json.
+Local independent model verified: 8 claim routes with PROVEN edge; UNKNOWN edge -> 0 cross-graph routes (claims intact in fixture); removing p2 ODIN membership -> 7 routes, only c2 suppressed; craft lens -> 4 routes. GPT Relate v1.5.0 receipt (15 checks, 88x64B packets) GPT-claimed, not independently verified; local Relate v1.2.0. Synthetic provenance preserved. No git pushes.
