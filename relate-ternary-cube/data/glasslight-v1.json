@@ -1,0 +1,326 @@
+{
+ "title": "The Glasslight Relay",
+ "notice": "Entirely invented. Locations are storyboard units, not Earth coordinates. No private input or real case material.",
+ "strata": [
+  [
+   "craft",
+   "Build & repair"
+  ],
+  [
+   "field",
+   "Field observations"
+  ],
+  [
+   "review",
+   "Review & decisions"
+  ],
+  [
+   "continuity",
+   "Custody & recovery"
+  ]
+ ],
+ "regions": [
+  [
+   "outer",
+   "Outer Arc",
+   20,
+   58
+  ],
+  [
+   "central",
+   "Central Ring",
+   53,
+   46
+  ],
+  [
+   "inner",
+   "Inner Rim",
+   78,
+   63
+  ]
+ ],
+ "places": [
+  [
+   "p1",
+   "Switchyard Studio",
+   "outer",
+   34,
+   50
+  ],
+  [
+   "p2",
+   "South Gantry",
+   "outer",
+   69,
+   67
+  ],
+  [
+   "p3",
+   "Glasslight Depot",
+   "central",
+   48,
+   29
+  ],
+  [
+   "p4",
+   "East Relay",
+   "inner",
+   25,
+   57
+  ],
+  [
+   "p5",
+   "Tide Archive",
+   "central",
+   69,
+   66
+  ],
+  [
+   "p6",
+   "Hollow Court",
+   "inner",
+   65,
+   35
+  ]
+ ],
+ "lenses": {
+  "craft": [
+   "craft",
+   "continuity"
+  ],
+  "field": [
+   "field",
+   "craft"
+  ],
+  "review": [
+   "review",
+   "field",
+   "craft",
+   "continuity"
+  ],
+  "continuity": [
+   "continuity",
+   "review"
+  ]
+ },
+ "claims": [
+  [
+   "c1",
+   "craft",
+   "p1",
+   20420209,
+   "The first clock kit exported usable timestamps."
+  ],
+  [
+   "c2",
+   "field",
+   "p2",
+   20420317,
+   "The missing relay crate left through the south gate."
+  ],
+  [
+   "c3",
+   "review",
+   "p6",
+   20420421,
+   "The field log alone met the review rule."
+  ],
+  [
+   "c4",
+   "continuity",
+   "p5",
+   20420515,
+   "The shiny archive copy contained a working normalizer."
+  ],
+  [
+   "c5",
+   "craft",
+   "p3",
+   20420714,
+   "The recovered backup rebuilt the missing relay index."
+  ],
+  [
+   "c6",
+   "field",
+   "p4",
+   20420909,
+   "The same relay was unserviceable after the flood drill."
+  ],
+  [
+   "c7",
+   "review",
+   "p6",
+   20421025,
+   "Two reports independently verified the East Relay sighting."
+  ],
+  [
+   "c8",
+   "continuity",
+   "p5",
+   20421204,
+   "A clean replay reproduced the approved index on the second machine."
+  ]
+ ],
+ "evidence": [
+  [
+   "e01",
+   "c1",
+   "s-run",
+   20420209,
+   "SUPPORT",
+   "REPLAY",
+   "A test reran the timestamp conversion."
+  ],
+  [
+   "e02",
+   "c2",
+   "s-chat",
+   20420317,
+   "SUPPORT",
+   "LEAD",
+   "An unsigned message guessed the south gate."
+  ],
+  [
+   "e03",
+   "c2",
+   "s-copy",
+   20420318,
+   "SUPPORT",
+   "LEAD",
+   "A copied chat repeated the original guess."
+  ],
+  [
+   "e04",
+   "c2",
+   "s-camera",
+   20420402,
+   "REFUTE",
+   "DIRECT",
+   "The gate image showed the opposite loading bay."
+  ],
+  [
+   "e05",
+   "c3",
+   "s-brief",
+   20420422,
+   "SUPPORT",
+   "RECORDED",
+   "The initial recommendation treated the log as sufficient."
+  ],
+  [
+   "e06",
+   "c3",
+   "s-rule",
+   20420428,
+   "REFUTE",
+   "DIRECT",
+   "The review record required a second independent source."
+  ],
+  [
+   "e07",
+   "c4",
+   "s-label",
+   20420516,
+   "SUPPORT",
+   "LEAD",
+   "The package label said restored."
+  ],
+  [
+   "e08",
+   "c4",
+   "s-test",
+   20420518,
+   "REFUTE",
+   "REPLAY",
+   "The exported time matched input byte for byte."
+  ],
+  [
+   "e09",
+   "c5",
+   "s-run",
+   20420720,
+   "SUPPORT",
+   "REPLAY",
+   "A rebuild from the older backup reproduced the index."
+  ],
+  [
+   "e10",
+   "c5",
+   "s-ledger",
+   20420721,
+   "SUPPORT",
+   "DIRECT",
+   "A fixture inventory matched the restored input manifest."
+  ],
+  [
+   "e11",
+   "c6",
+   "s-inspect",
+   20420909,
+   "SUPPORT",
+   "DIRECT",
+   "An inspection noted a damaged mounting shoe."
+  ],
+  [
+   "e12",
+   "c6",
+   "s-bench",
+   20420910,
+   "REFUTE",
+   "REPLAY",
+   "A separate bench record reported the relay passed a limited test."
+  ],
+  [
+   "e13",
+   "c7",
+   "s-twin",
+   20421025,
+   "SUPPORT",
+   "LEAD",
+   "A second report cited the same original note."
+  ],
+  [
+   "e14",
+   "c7",
+   "s-audit",
+   20421107,
+   "REFUTE",
+   "DIRECT",
+   "The review traced both reports to one source root."
+  ],
+  [
+   "e15",
+   "c8",
+   "s-replay",
+   20421205,
+   "SUPPORT",
+   "REPLAY",
+   "The clean machine produced the same index as the approved reference."
+  ],
+  [
+   "e16",
+   "c8",
+   "s-chat",
+   20421204,
+   "REFUTE",
+   "LEAD",
+   "An earlier unverified note guessed the machines differed."
+  ]
+ ],
+ "roots": {
+  "s-chat": "r-rumor",
+  "s-copy": "r-rumor",
+  "s-twin": "r-rumor",
+  "s-camera": "r-camera",
+  "s-brief": "r-review",
+  "s-rule": "r-policy",
+  "s-label": "r-packager",
+  "s-test": "r-test",
+  "s-run": "r-builder",
+  "s-ledger": "r-ledger",
+  "s-inspect": "r-inspection",
+  "s-bench": "r-bench",
+  "s-audit": "r-audit",
+  "s-replay": "r-replay"
+ }
+}

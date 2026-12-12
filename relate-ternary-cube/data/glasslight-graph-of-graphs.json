@@ -1,0 +1,69 @@
+{
+ "synthetic": true,
+ "provenance": "synthetic-fixture",
+ "graphs": [
+  [
+   "strata",
+   "MIND_GRAPH"
+  ],
+  [
+   "odin-m2",
+   "PLACE_GRAPH"
+  ],
+  [
+   "relate-bridge",
+   "BRIDGE_GRAPH"
+  ]
+ ],
+ "in_graph": {
+  "strata": [
+   "Layer",
+   "MindNode",
+   "Claim"
+  ],
+  "odin-m2": [
+   "Place",
+   "Region"
+  ],
+  "relate-bridge": [
+   "Evidence",
+   "Source"
+  ]
+ },
+ "edge": {
+  "id": "b-strata-odin",
+  "from": "strata",
+  "to": "odin-m2",
+  "predicate": "CLAIM_TO_PLACE",
+  "state": "PROVEN",
+  "known_day": 20420101,
+  "provenance": "synthetic-fixture",
+  "bridge_graph_id": "relate-bridge"
+ },
+ "mind_nodes": [
+  [
+   "craft",
+   0.2,
+   0.55,
+   0.25
+  ],
+  [
+   "field",
+   0.7,
+   0.34,
+   0.7
+  ],
+  [
+   "review",
+   0.52,
+   0.76,
+   0.55
+  ],
+  [
+   "continuity",
+   0.35,
+   0.28,
+   0.62
+  ]
+ ]
+}
